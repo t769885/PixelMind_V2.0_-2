@@ -1,16 +1,50 @@
-# React + Vite
+# 📸 Pixel Mind (灵感捕手) — AI 视觉情绪板与灵感墙
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **这不是你的知识库，这是你的视觉「直觉捕手」。**  
+> 抛弃复杂的分类目录与整理焦虑，把脆弱的灵光乍现，钉在时间的拍立得墙上。
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ 产品灵魂：直觉的容纳
 
-## React Compiler
+当我们在网路上看到一张让人「哇」出声的截图或配色，如果强迫自己去建目录、打标签、写笔记，灵感瞬间就冷却了。  
+**Pixel Mind** 专为视觉工作者设计，我们只用「一周的时间轴」来锚定回忆。把收集灵感的过程，变得像是在实体桌面上摆弄拍立得照片一样，充满温度的手作仪式感。
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🎨 令人惊艳的视觉体验
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+*   **📸 哈苏（Hasselblad）经典美学**：极致沉浸的深渊黑（#050505）底色，搭配高饱和度的快门橘（#E4592D），让每一张图片都是画面的绝对主角。
+*   **🫧 疗愈玻璃流光背景**：背景漂浮着随机缓慢流动的有机气泡，带有霓虹偏光，在暗色背景下如同液体金属，抚平创作者的空白页面焦虑。
+*   **🍿 拍立得卡片实体隐喻**：每张照片都会被赋予随机但稳定的微小旋转倾斜度，顶部钉有 3D 糖果图钉、或是黏贴着 31% 磨砂质感的纸胶带，打破数位的冰冷。
+*   **🎞️ 阶梯 z-index 物理层叠**：卡片边缘自然溢出格线，滑鼠悬浮时会轻柔地向上位移并置顶，营造出「用手指捏起相纸」的立体空间感。
+
+---
+
+## 🚀 核心超能力功能
+
+### 1. 魔法贴上（Paste Anywhere）
+在任何地方看到好看的设计，按 `Cmd+C` 复制，将滑鼠移到 Pixel Mind 对应的日期格子上方，直接按下 `Cmd+V`。啪！卡片瞬间上传并挂载图钉，完全不需要点击任何按钮或上传视窗。
+
+### 2. AI 双语设计语汇解构 & MJ 咏唱标签
+后端 AI 大脑会在你贴上图片的几秒钟内，自动拆解画面的设计风格、表面处理、配色与字体（例如：`玻璃拟态|Glassmorphism`、`编辑式排版|Editorial Layout`）。
+*   **一键复制 Prompt**：点击标签旁边的小按钮，**会自动提取后半部的纯英文 Term 写入剪贴簿**，可以直接丢进 Midjourney / Stable Diffusion 当作高级咏唱词使用！
+
+### 3. 果冻版型变形器（Spring Size）
+提供小 1:1、中 1:1、直立 9:16（适合手机UI/海报）、大 1:1 四种版型。切换时周围卡片会伴随 **Spring 弹性物理动画** 像果冻般自动避让与重排，极度丝滑。
+
+### 4. 周摘要统计与横线笔记纸
+*   **周摘要报告**：一键开启右侧玻璃面板，看见本周收集的图片总数、提炼的词汇数，以及你偏好的视觉热门词频排行榜。
+*   **手写质感记事纸**：右下角提供一张钢笔横线质感的信纸，打字时带有沉浸心流，并且在你停止打字 1.5 秒内自动无感储存。
+
+### 5. 双倍超采样情绪板烘焙（Export PNG）
+点击预览情绪板，系统会将你整周的拍立得墙（包含纸张颗粒、背景流光、倾斜度、图钉）以 2 倍解析度完美定格，导出为一张精致的 PNG 海报，方便你分享至社群平台。
+
+---
+
+## 🛠️ 开箱即用的后端黑科技
+
+*   **🕵️ 智能代理雷达 (Smart Auto-Proxy Probing)**：Node.js 预设不走系统代理。我们设计了后端探测大脑，启动时 3 秒内自动静默排查本地 Clash/v2ray 埠口，自动无感穿透网络壁垒。
+*   **🩹 动态模型黑名单自愈**：Gemini 免费额度超限 (429) 或名称不存在时，系统会自动探测你的 Key 实际有权限的模型清单，自动切换至下一顺位重试，决不红字闪退。
+*   **🔌 万用 OpenAI 相容插座**：没有国外 Key？设定中一键切换至「通义千问/智谱/豆包」，自动直连国内伺服器，免翻墙享受毫秒级分析。
+*   **💾 100% 本地数据安全**：不需要安装任何 SQL 资料库，所有图片和数据库都存在你本地的 `data/` 文件中，隐私绝不上云。
